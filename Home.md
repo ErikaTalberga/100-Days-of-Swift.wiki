@@ -1,0 +1,14 @@
+## Welcome to the 100-Days-of-Swift wiki!
+
+### Project1
+* Setting up Table View for displaying a list of items
+* Using `FileManager` for retrieving list of items that start with a prefix "nssl" 
+* Sort array of items for consistent order
+* Implementing `numberOfRowsInSection` and `cellForRowAt` methods
+* Pushing `DetailViewController` onto navigation stack, when item is tapped in Table View to see details about the item
+
+### Project2
+* Made outlets and action functions for storyboard buttons
+* Created array of countries, which gets shuffled with `askQuestion` method by randomly selecting a country and updating UI
+* Score tracking
+* Alert with the result after user taps a button. When "Continue" is pressed, the `askQuestion` method is called again and presents a new question.
