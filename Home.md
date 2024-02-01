@@ -12,3 +12,7 @@
 * Created array of countries, which gets shuffled with `askQuestion` method by randomly selecting a country and updating UI
 * Score tracking
 * Alert with the result after user taps a button. When "Continue" is pressed, the `askQuestion` method is called again and presents a new question.
+
+### Project3
+* Updated Project2 with `barButtonItem` for sharing pictures. 
+* Configured info.plist file to ask for users permission for saving picture
