@@ -16,3 +16,9 @@
 ### Project3
 * Updated Project2 with `barButtonItem` for sharing pictures. 
 * Configured info.plist file to ask for users permission for saving picture
+
+### Project4
+* Use WebKit 
+* Use `decision handler` to check if website has valid URL and URL host, if not, show alert
+* Make `bar button items` - `progress bar`, `spacer`
+* Change app from user choosing websites from `tab bar button` to listing all in table view. 
