@@ -22,3 +22,9 @@
 * Use `decision handler` to check if website has valid URL and URL host, if not, show alert
 * Make `bar button items` - `progress bar`, `spacer`
 * Change app from user choosing websites from `tab bar button` to listing all in table view. 
+
+### Project5
+* Added text fields to `UIAlertController`
+* Using `Bundle` to find path to file
+* Using `closures`
+* Logic to finding if word is already used, is real (using `NSRange`) and uses the letters from original word
