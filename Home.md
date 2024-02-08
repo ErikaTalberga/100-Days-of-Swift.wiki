@@ -28,3 +28,12 @@
 * Using `Bundle` to find path to file
 * Using `closures`
 * Logic to finding if word is already used, is real (using `NSRange`) and uses the letters from original word
+
+### Project6/6a
+* Auto-layout, making constraints programmatically
+
+### Project7
+* Parsing JSON data
+* Making models
+* Creating `tab bar items`
+* Displaying JSON data in table view
