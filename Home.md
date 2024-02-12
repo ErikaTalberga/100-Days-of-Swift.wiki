@@ -37,3 +37,14 @@
 * Making models
 * Creating `tab bar items`
 * Displaying JSON data in table view
+
+### Project8
+* Making UI programmatically (buttons, labels)
+* Adding targets
+* Modifying `strings` using `replacingOccurrences`, `trimmingCharacters`
+* Adding game logic
+
+### Project9
+* Threading
+* Using `DispatchQueue`
+* Using `performSelector`
