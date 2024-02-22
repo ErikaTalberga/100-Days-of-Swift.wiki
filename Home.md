@@ -48,3 +48,9 @@
 * Threading
 * Using `DispatchQueue`
 * Using `performSelector`
+
+### Project10
+* Using `UICollectionView` to display cells
+* Picking image with `UIImagePicker`
+* Giving names with `UUID`
+* Making custom class with `NSObject`
