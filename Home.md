@@ -54,3 +54,10 @@
 * Picking image with `UIImagePicker`
 * Giving names with `UUID`
 * Making custom class with `NSObject`
+
+### Project11
+* Use of `SpriteKit`, `SKSpriteNode`, `SKPhysicsBody`
+* Make static game elements (bouncers, obstacles) and position them on game screen
+* Make dynamic game elements (balls)
+* Animations, special effects - SKAction, `SKEmitterNode`
+* Collision detection `SKPhysicsContactDelegate`
