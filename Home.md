@@ -61,3 +61,6 @@
 * Make dynamic game elements (balls)
 * Animations, special effects - SKAction, `SKEmitterNode`
 * Collision detection `SKPhysicsContactDelegate`
+
+### Project12a and Project12b
+* Save user settings and data using `UserDefaults`, `NSCoding` and `Codable`
